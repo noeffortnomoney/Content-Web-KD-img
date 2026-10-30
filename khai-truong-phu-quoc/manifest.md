@@ -11,9 +11,12 @@ Link chạy: `https://cdn.jsdelivr.net/gh/noeffortnomoney/Content-Web-KD-img@mai
 
 | vai trò ô | tên file | thông tin | URL Cloudinary cũ |
 |---|---|---|---|
-| banner-pc | `banner-pc.webp` | 2292x1061 · 272 KB · đặc | https://res.cloudinary.com/dy5tp5etd/image/upload/c_scale,w_2292/f_auto,q_auto/v1793161022/Banner_hero_PQ-01_dcfma5.jpg |
-| banner-tablet | `banner-tablet.webp` | 1800x1352 · 250 KB · đặc | https://res.cloudinary.com/dy5tp5etd/image/upload/c_scale,w_1800/f_auto,q_auto/v1793161021/Banner_hero_PQ-02_qyql8k.jpg |
-| banner-mobile | `banner-mobile.webp` | 1290x1904 · 243 KB · đặc | https://res.cloudinary.com/dy5tp5etd/image/upload/c_crop,w_2817,h_4157,x_0,y_535/c_scale,w_1290/f_auto,q_auto/v1793168779/Banner_hero_PQ-03_w3vgbl.jpg |
+| banner-pc *(đang dùng, từ 2026-10-30)* | `banner-pc-v2.webp` | 2292x1061 · 270 KB · đặc | https://res.cloudinary.com/dy5tp5etd/image/upload/c_scale,w_2292/f_auto,q_auto/v1793349035/demo-popup_23-01_1_vcjlbo.jpg |
+| banner-tablet *(đang dùng, từ 2026-10-30)* | `banner-tablet-v2.webp` | 1800x1352 · 246 KB · đặc | https://res.cloudinary.com/dy5tp5etd/image/upload/c_scale,w_1800/f_auto,q_auto/v1793349035/demo-popup_23-02_1_xlgloj.jpg |
+| banner-mobile *(đang dùng, từ 2026-10-30)* | `banner-mobile-v2.webp` | 1290x1991 · 257 KB · đặc | https://res.cloudinary.com/dy5tp5etd/image/upload/c_crop,w_2817,h_4347,x_0,y_345/c_scale,w_1290/f_auto,q_auto/v1793349035/demo-popup_23-03_1_adbpin.jpg |
+| banner-pc *(bản cũ, giữ tới khi dán đè bài)* | `banner-pc.webp` | 2292x1061 · 272 KB · đặc | https://res.cloudinary.com/dy5tp5etd/image/upload/c_scale,w_2292/f_auto,q_auto/v1793161022/Banner_hero_PQ-01_dcfma5.jpg |
+| banner-tablet *(bản cũ, giữ tới khi dán đè bài)* | `banner-tablet.webp` | 1800x1352 · 250 KB · đặc | https://res.cloudinary.com/dy5tp5etd/image/upload/c_scale,w_1800/f_auto,q_auto/v1793161021/Banner_hero_PQ-02_qyql8k.jpg |
+| banner-mobile *(bản cũ, giữ tới khi dán đè bài)* | `banner-mobile.webp` | 1290x1904 · 243 KB · đặc | https://res.cloudinary.com/dy5tp5etd/image/upload/c_crop,w_2817,h_4157,x_0,y_535/c_scale,w_1290/f_auto,q_auto/v1793168779/Banner_hero_PQ-03_w3vgbl.jpg |
 | uu-dai-nem-t1-chuan-pc | `uu-dai-nem-t1-chuan-pc.webp` | 1500x786 · 57 KB · đặc | https://res.cloudinary.com/dy5tp5etd/image/upload/f_auto,q_auto/v1793093708/Icon_PQ_PC-20_rqltq7.jpg |
 | uu-dai-nem-t1-chuan-mb | `uu-dai-nem-t1-chuan-mb.webp` | 899x981 · 52 KB · đặc | https://res.cloudinary.com/dy5tp5etd/image/upload/f_auto,q_auto/v1793093708/Icon_PQ_MOBILE-09_edhlxi.jpg |
 | uu-dai-nem-t1-yeucau-pc | `uu-dai-nem-t1-yeucau-pc.webp` | 1500x549 · 33 KB · đặc | https://res.cloudinary.com/dy5tp5etd/image/upload/f_auto,q_auto/v1793087693/Icon_PQ_PC-21_ahxdni.jpg |
