@@ -41,3 +41,6 @@ Link chạy: `https://cdn.jsdelivr.net/gh/noeffortnomoney/Content-Web-KD-img@mai
 | giuong (mb) | `giuong-mb.webp` | 899x729 · 31 KB | Icon km nam moi 27_dien thoai(13).jpg |
 | sofa (pc) | `sofa-pc.webp` | 1590x514 · 29 KB | Icon km nam moi 27_may tinh (15).jpg |
 | sofa (mb) | `sofa-mb.webp` | 899x729 · 30 KB | Icon km nam moi 27_dien thoai(14).jpg |
+| Quà Mini game: Gối PressureFree Air + linh vật | `qua-goi-pressurefree-air-linh-vat.webp` | 764x426 · 53 KB · alpha | PNG 1050x569, cắt sát vật thể |
+| Thử thách 1: Gối nào tên ấy | `thu-thach-goi-nao-ten-ay.webp` | 483x375 · 28 KB · alpha | PNG 483x375 |
+| Thử thách 2: Mảnh ghép bất ngờ | `thu-thach-manh-ghep-bat-ngo.webp` | 482x374 · 36 KB · alpha | PNG 482x374 |
