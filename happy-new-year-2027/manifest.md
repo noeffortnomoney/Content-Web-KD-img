@@ -15,3 +15,6 @@ Link chạy: `https://cdn.jsdelivr.net/gh/noeffortnomoney/Content-Web-KD-img@mai
 | Gối TravelGo | `goi-travelgo.webp` | 640x608 · 33 KB · alpha | PNG 3273x3132 |
 | Bộ 2 vỏ bọc gối Serenity Premium | `vo-goi-serenity-premium.webp` | 489x640 · 40 KB · alpha | PNG 4064x4536 |
 | Gift voucher mua nệm và gối (300.000 + 500.000) | `gift-voucher-nem-goi.webp` | 795x900 · 123 KB · alpha | PNG 5467x6233 |
+| Banner hero PC (≥901px) | `banner-pc.webp` | 2292x1061 · 382 KB | JPG 2292x1061 gửi trực tiếp |
+| Banner hero tablet (621–900px) | `banner-tablet.webp` | 1800x1352 · 332 KB | JPG 1800x1352 gửi trực tiếp |
+| Banner hero mobile (≤620px) | `banner-mobile.webp` | 1352x2252 · 280 KB | JPG 1352x2252 gửi trực tiếp |
