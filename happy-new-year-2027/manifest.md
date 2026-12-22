@@ -44,3 +44,8 @@ Link chạy: `https://cdn.jsdelivr.net/gh/noeffortnomoney/Content-Web-KD-img@mai
 | Quà Mini game: Gối PressureFree Air + linh vật | `qua-goi-pressurefree-air-linh-vat.webp` | 764x426 · 53 KB · alpha | PNG 1050x569, cắt sát vật thể |
 | Thử thách 1: Gối nào tên ấy | `thu-thach-goi-nao-ten-ay.webp` | 483x375 · 28 KB · alpha | PNG 483x375 |
 | Thử thách 2: Mảnh ghép bất ngờ | `thu-thach-manh-ghep-bat-ngo.webp` | 482x374 · 36 KB · alpha | PNG 482x374 |
+| sofa (pc) v2 — chữ to | `sofa-pc-v2.webp` | 1590x617 · 31 KB | ảnh sếp gửi 2026-12-22, thay `sofa-pc.webp` |
+| giường (pc) v2 — chữ to | `giuong-pc-v2.webp` | 1590x617 · 32 KB | ảnh sếp gửi 2026-12-22, thay `giuong-pc.webp` |
+| gối mua 2 tặng 1 (pc) v2 — chữ to | `goi-mua2-tang1-pc-v2.webp` | 1590x222 · 12 KB | ảnh sếp gửi 2026-12-22, thay `goi-mua2-tang1-pc.webp` |
+| ga/mền mua 1 tặng 1 (pc) v2 — chữ to | `ga-men-mua1-tang1-pc-v2.webp` | 1590x222 · 7 KB | ảnh sếp gửi 2026-12-22, thay `ga-men-mua1-tang1-pc.webp` |
+| giảm 10% (pc) v2 — chữ to | `giam-10-pc-v2.webp` | 1590x213 · 5 KB | ảnh sếp gửi 2026-12-22, thay `giam-10-pc.webp` |
